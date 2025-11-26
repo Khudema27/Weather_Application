@@ -1,16 +1,19 @@
-# weather_app
+# Weather App
 
-A new Flutter project.
+A simple weather application to check the weather anywhere in the world with features like weather history and dark/light mode.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- 🌍 Check weather for any city or country worldwide  
+- 📜 View weather history of searched locations  
+- 🌗 Switch between dark mode and light mode  
 
-A few resources to get you started if this is your first Flutter project:
+## Setup & Run Instructions
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+1. **Clone the repository**: 
+   _git bash_
+   git clone https://github.com/YourUsername/Weather_Application.git
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+2. **API Location**:
+   final String apiKey = '6a9937bc1aa7ba6d418a51e545855636'; //API_KEY
+
