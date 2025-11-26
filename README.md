@@ -14,6 +14,4 @@ A simple weather application to check the weather anywhere in the world with fea
    _git bash_
    git clone https://github.com/YourUsername/Weather_Application.git
 
-2. **API Location**:
-   final String apiKey = '6a9937bc1aa7ba6d418a51e545855636'; //API_KEY
 
